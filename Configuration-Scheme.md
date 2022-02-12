@@ -1,0 +1,42 @@
+### Example effect:
+```yml
+effects:
+  circle:
+    displayName: "Rainbow Circle"
+    armorColor: "rainbow"
+    permission: "tre.circle"
+    variables: [ 'r', 'x','y' ]
+    enableCaching: true
+    onTick:
+      interval: 1
+      times: 32
+      do:
+        - variable r=2*{PI}*{i}/32
+        - variable x=cos({r})
+        - variable y=sin({r})
+        - particle [effect=redstone,direction=true,x={x},y={y},amount=10,from=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
+```
+
+# Basics
+
+Read below to understand the basics of creating effects. 
+
+## Creating effect
+```yml
+effects:
+  key:
+    displayName: "NAME" # optional
+    armorColor: "COLOR" # optional
+    permission: "PERMISSION" # optional
+``` 
+* `key` is unique to effect, it won't be showing up in-game except the */trelytra select* command.
+  * Avoid using space or special characters.
+* `displayName` is the name that shows up in-game (GUIs). It could be any name, you can write anything you want, and no need to use unique names.
+  * If you don't give your effect a display name, the plugin will display effect's key name automatically. 
+* `armorColor` represents the color that effect will use in GUI.
+  * If you want animation, you can use **rainbow** or select a color scheme from colors.yml.
+  * Or just copy a hex color and paste it.
+  * Don't use color names like red, blue, etc. The code won't understand.
+* `permission` represents the permission needed for this effect.
+
+And that's it! You created a new effect. The next step is on the Creating New Effect page.

@@ -3,5 +3,5 @@
 **Effects**
 
 * [Understanding effects](https://github.com/ItsZypec/Treasure-Elytra/wiki/Understanding-Effects)
-  * Configuration scheme
+  * [Configuration scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Configuration-Scheme)
   * Creating new effect

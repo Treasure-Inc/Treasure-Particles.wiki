@@ -1,7 +1,7 @@
 Welcome to the TreasureElytra wiki!
 
-* Understanding effects
-  * Configuration scheme: _soon_
-  * Creating new effect: _soon_
+* [Understanding effects](https://github.com/ItsZypec/Treasure-Elytra/wiki/Understanding-Effects)
+  * [Configuration scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Configuration-Scheme)
+  * [Creating new effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect)
 * Colors
   * Adding new color scheme: _soon_

@@ -4,4 +4,4 @@ Welcome to the TreasureElytra wiki!
   * [Configuration scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Configuration-Scheme)
   * [Creating new effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect)
 * Colors
-  * Adding new color scheme: _soon_
+  * [Adding new color scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Adding-New-Color-Scheme)

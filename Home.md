@@ -6,5 +6,5 @@ Welcome to the TreasureElytra wiki!
 * Colors
   * [Adding new color scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Adding-New-Color-Scheme)
 * Main Config
-  * [Locale](hhttps://github.com/ItsZypec/Treasure-Elytra/wiki/Locale)
+  * [Locale](https://github.com/ItsZypec/Treasure-Elytra/wiki/Locale)
   * [Permissions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Permissions)

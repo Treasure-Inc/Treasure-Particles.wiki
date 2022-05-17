@@ -102,6 +102,11 @@ effects:
 
 ***
 
+**preset <unique-key>**
+* `unique-key`: preset key (defined in presets.yml) 
+
+***
+
 **sound ...**
 * `name`: sound name (example = `entity.arrow.hit_player`) 
 * `clientSide`: plays sound for only the player if true (default = false)

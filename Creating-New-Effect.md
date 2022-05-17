@@ -50,7 +50,11 @@ effects:
 * You may use numbers.
 
 **Note:**
-- The plugin will automatically add the `i` variable if you set the `times` option greater than 1. It represents the loop timer.
+* The plugin will automatically add the `i` variable if you set the `times` option greater than 1. It represents the loop timer.
+* And there are other pre-defined variables for you to use
+  * `PI` = 3,14...
+  * `RANDOM` = random decimal between 0-1
+  * `TICK` = game tick
 
 ## On Tick
 
@@ -74,7 +78,7 @@ effects:
         - sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=1]
 ```
 
-**variable ....**
+**variable ...**
 * Write the name of the variable which you wanna update
 * Insert operator like `=`, `+=`, `-=`, `*=` etc.
 * Then write the equation you'd like.
@@ -83,7 +87,7 @@ effects:
 
 ***
 
-**particle ....**
+**particle [...]**
 * Required args:
   * `effect`: particle name (see [ParticleEffect](https://github.com/ByteZ1337/ParticleLib/blob/master/src/main/java/xyz/xenondevs/particle/ParticleEffect.java))
   * `from`: where the particle spawn from (values: head, feet)
@@ -102,13 +106,28 @@ effects:
 
 ***
 
-**preset <unique-key>**
+**conditional (condition) ? execute-if-condition-is-true : execute-if-condition-is-false**
+Examples:
+* conditional (timer>=20) ? variable timer=0 : variable timer+=1
+  * Set `timer` to 0 when `timer` is greater than or equal to 20
+  * Add 1 to `timer` when `timer` is less than 20
+* conditional (reverse==1 && x>90) ? variable reverse=0 : none
+  * Set `reverse` to 0 when `reverse` is equal to 1 and `x` is greater than 90
+  * Otherwise, do nothing
+* conditional ((reverse==1 && x>90) || (reverse!=1 && x<0)) ? preset play-sound : none
+  * Play sound when (`reverse` is equal to 1 and `x` is greater than 90) or (`reverse` is not equal to 1 and `x` is less than 0)
+  * Otherwise, do nothing
+
+***
+
+**preset unique-key**
 * `unique-key`: preset key (defined in presets.yml) 
 
 ***
 
-**sound ...**
+**sound [...]**
 * `name`: sound name (example = `entity.arrow.hit_player`) 
 * `clientSide`: plays sound for only the player if true (default = false)
 * `volume`: sound volume (default = 1)
 * `pitch`: sound pitch (default = 1)
+* Example: `sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=2]`

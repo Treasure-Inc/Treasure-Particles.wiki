@@ -108,7 +108,7 @@ effects:
 
 **conditional (condition) ? execute-if-condition-is-true : execute-if-condition-is-false**
 
-_Examples:_
+___Examples:___
 * conditional (timer>=20) ? variable timer=0 : variable timer+=1
   * Set `timer` to 0 when `timer` is greater than or equal to 20
   * Add 1 to `timer` when `timer` is less than 20

@@ -1,4 +1,4 @@
-Welcome to the TreasureElytra wiki!
+# Welcome to the Treasure Elytra Wiki!
 
 * [Understanding effects](https://github.com/ItsZypec/Treasure-Elytra/wiki/Understanding-Effects)
   * [Configuration scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Configuration-Scheme)

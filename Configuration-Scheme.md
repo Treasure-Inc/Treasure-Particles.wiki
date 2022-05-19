@@ -1,4 +1,5 @@
-### Example effect:
+# Example
+`effects.yml`
 ```yml
 effects:
   circle:

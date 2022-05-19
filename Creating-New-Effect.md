@@ -1,10 +1,11 @@
-### Example effect:
+# Example
+`effects.yml`
 ```yml
 effects:
   circle:
     displayName: "Rainbow Circle"
     armorColor: "rainbow"
-    permission: "tre.circle"
+    permission: "trelytra.circle"
     variables: [ 'r', 'x','y' ]
     enableCaching: true
     onTick:
@@ -17,9 +18,9 @@ effects:
         - particle [effect=redstone,direction=true,x={x},y={y},amount=10,from=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
 ```
 
-On the previous page, we've created a new effect. Now you will learn how to spawn particles, play sounds or add/edit variables.
+On the previous page, we've created a new effect. Now you will learn how to spawn particles, play sounds, send action bar messages or add/edit variables.
 
-## Caching
+# Caching
 
 First of all, you need to understand what is caching. For better optimization, we added an option that calculates and caches all mathematical equations when the plugin is loaded. 
 
@@ -35,9 +36,31 @@ effects:
 * This feature may break your effect.
   * If the effect stops working properly when you enabled caching, just disable it.
 
-## Variables
+# Permission
 
-TrElytra lets you add your effects easily and the most important part of adding effect is using variables. You must list your variables first for the plugin to define them.
+Adding permission to effect can be done in 2 ways
+
+1. Using hardcoded permission
+```yml
+effects:
+  circle:
+    displayName: "Rainbow Circle"
+    armorColor: "rainbow"
+    permission: "trelytra.rainbow-circle"
+```
+
+2. Getting permission by key from config.yml
+```yml
+effects:
+  circle:
+    displayName: "Rainbow Circle"
+    armorColor: "rainbow"
+    permission: "%rainbow" # It will be replaced with the permission "rainbow" that is defined in the permissions section in `config.yml`
+```
+
+# Variables
+
+TrElytra lets you add your effects easily and the most important part of adding effects is using variables. You must list your variables first for the plugin to define them.
 
 ```yml
 effects:
@@ -51,12 +74,16 @@ effects:
 
 **Note:**
 * The plugin will automatically add the `i` variable if you set the `times` option greater than 1. It represents the loop timer.
-* And there are other pre-defined variables for you to use
+
+## Pre-defined Variables
   * `PI` = 3,14...
   * `RANDOM` = random decimal between 0-1
   * `TICK` = game tick
+  * `playerYaw` = player's yaw
+  * `playerPitch` = player's pitch
+  * `playerX`, `playerY`, `playerZ` = player's x,y,z locations 
 
-## On Tick
+# On Tick
 
 This is the part where we add particles, sounds and update our variables.
 
@@ -78,16 +105,26 @@ effects:
         - sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=1]
 ```
 
-**variable ...**
+## Script Types
+
+### Edit Variable
+> **variable ...**
+
 * Write the name of the variable which you wanna update
 * Insert operator like `=`, `+=`, `-=`, `*=` etc.
 * Then write the equation you'd like.
-  * plugin supports `sin`, `cos`, `tan`, `cot`, `sqrt`, `atan` factors
+  * supports `sin`, `cos`, `tan`, `cot`, `sqrt`, `atan`, `abs`
   * and `*`, `/`, `+`, `-`, `% (remainder)`, `^ (pow)`.
+* Examples
+  * `variable r=2*{PI}*{i}/32`
+  * `variable x=cos({r})`
+  * `variable y=sin({r})`
 
 ***
 
-**particle [...]**
+### Spawn Particle
+> **particle [...]**
+
 * Required args:
   * `effect`: particle name (see [ParticleEffect](https://github.com/ByteZ1337/ParticleLib/blob/master/src/main/java/xyz/xenondevs/particle/ParticleEffect.java))
   * `from`: where the particle spawn from (values: head, feet)
@@ -106,7 +143,8 @@ effects:
 
 ***
 
-**conditional (condition) ? execute-if-condition-is-true : execute-if-condition-is-false**
+### Conditions
+> **conditional (condition) ? execute-if-condition-is-true : execute-if-condition-is-false**
 
 __Examples:__
 * conditional (timer>=20) ? variable timer=0 : variable timer+=1
@@ -121,12 +159,16 @@ __Examples:__
 
 ***
 
-**preset unique-key**
+### Presets
+> **preset unique-key**
+
 * `unique-key`: preset key (defined in presets.yml) 
 
 ***
 
-**sound [...]**
+### Play Sound
+> **sound [...]**
+
 * `name`: sound name (example = `entity.arrow.hit_player`) 
 * `clientSide`: plays sound for only the player if true (default = false)
 * `volume`: sound volume (default = 1)

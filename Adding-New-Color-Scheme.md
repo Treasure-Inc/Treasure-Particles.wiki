@@ -1,4 +1,5 @@
-### Example color scheme:
+# Example
+`colors.yml`
 ```yml
 colors:
   redtoblue: # unique key

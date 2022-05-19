@@ -1,4 +1,5 @@
-### Example preset:
+# Example
+`presets.yml`
 ```yml
 quadhelix-reverse:
   - "variable stepY+=1"

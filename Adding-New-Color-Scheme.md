@@ -2,9 +2,15 @@
 `colors.yml`
 ```yml
 colors:
-  redtoblue: # unique key
-    values: ["#FC5C7D", "#6A82FB"] # color values, you can add any hex color you'd like
-    size: 50 # size of the color cache
+  redtoblue:
+    values: [ "#FC5C7D", "#6A82FB" ]
+    size: 50
+  gradient1:
+    values: [ "#6699CC", "#FFF275", "#FF8C42", "#FF3C38", "#A23E48" ]
+    size: 100
+  gradient2:
+    values: [ "#FFFFFF", "#89918b" ]
+    size: 20
 ```
 
 

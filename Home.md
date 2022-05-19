@@ -10,3 +10,5 @@
 * Main Config
   * [Locale](https://github.com/ItsZypec/Treasure-Elytra/wiki/Locale)
   * [Permissions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Permissions)
+* Messages
+  * [Messages](https://github.com/ItsZypec/Treasure-Elytra/wiki/Messages)

@@ -3,6 +3,9 @@
 * Effects
   * [Configuration scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Configuration-Scheme)
   * [Creating new effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect)
+    * [Caching](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#caching)
+    * [Variables](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#variables)
+    * [Script Types](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#script-types)
 * Colors
   * [Adding new color scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Adding-New-Color-Scheme)
 * Presets

@@ -8,6 +8,7 @@
 * Presets
   * [Creating presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets)
 * Main Config
+  * [General](https://github.com/ItsZypec/Treasure-Elytra/wiki/General)
   * [Locale](https://github.com/ItsZypec/Treasure-Elytra/wiki/Locale)
   * [Permissions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Permissions)
 * Messages

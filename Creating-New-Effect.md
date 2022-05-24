@@ -174,3 +174,42 @@ __Examples:__
 * `volume`: sound volume (default = 1)
 * `pitch`: sound pitch (default = 1)
 * Example: `sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=2]`
+
+***
+
+### Chat Message
+> **chat (message)**
+
+* Examples
+  * `<green><b>DEBUG:</b> x={x} y={y}, z={z}`
+
+***
+
+### Actionbar
+> **actionbar (message)**
+
+* Examples
+  * `<green><b>DEBUG:</b> x={x} y={y}, z={z}`
+
+***
+
+### Title
+> **title title=(title) &&& subtitle=(subtitle) &&& fadeIn=(fadeIn) &&& stay=(stay) && fadeOut=(fadeOut)**
+
+* Examples
+  * `title title=Active Effect &&& subtitle=<rainbow><b>Rainbow Circle &&& stay=20`
+  * `title subtitle=<b>PARKOUR! &&& fadeIn=10 &&& stay=60 &&& fadeOut=10`
+
+***
+
+### None
+> **none**
+
+* Do nothing
+
+***
+
+### Return
+> **return**
+
+* When `return` is executed, further lines won't be executed

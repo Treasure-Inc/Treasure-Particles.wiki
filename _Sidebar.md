@@ -9,6 +9,7 @@
 
 **Configuration**
 
+* [General](https://github.com/ItsZypec/Treasure-Elytra/wiki/General)
 * [Permissions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Permissions)
 * [Locale](https://github.com/ItsZypec/Treasure-Elytra/wiki/Locale) 
 * [Messages](https://github.com/ItsZypec/Treasure-Elytra/wiki/Messages)

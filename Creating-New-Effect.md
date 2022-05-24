@@ -85,7 +85,7 @@ effects:
 
 # On Tick
 
-This is the part where we add particles, sounds and update our variables.
+This is the part where we spawn particles, play sounds, send messages or update our variables.
 
 ```yml
 effects:
@@ -205,7 +205,7 @@ __Examples:__
 ### None
 > **none**
 
-* Do nothing
+* Does nothing
 
 ***
 

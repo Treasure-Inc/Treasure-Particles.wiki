@@ -107,6 +107,17 @@ effects:
 
 ## Script Types
 
+1. [Variables](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#Edit-Variable)
+2. [Particles](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#Spawn-Particle)
+3. [Conditions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#Conditions)
+4. [Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#Presets)
+5. [Play Sound](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#Play-Sound)
+6. [Chat Message](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#Chat-Message)
+7. [Actionbar Message](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#Actionbar)
+8. [Title Message](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#Title)
+9. [None](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#None)
+10. [Return](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#Return)
+
 ### Edit Variable
 > **variable ...**
 
@@ -170,7 +181,7 @@ __Examples:__
 > **sound [...]**
 
 * `name`: sound name (example = `entity.arrow.hit_player`) 
-* `clientSide`: plays sound for only the player if true (default = false)
+* `clientSide`: plays sound for only the player if true (default = true)
 * `volume`: sound volume (default = 1)
 * `pitch`: sound pitch (default = 1)
 * Example: `sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=2]`

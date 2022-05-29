@@ -118,6 +118,8 @@ effects:
 9. [None](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#None)
 10. [Return](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#Return)
 
+***
+
 ### Edit Variable
 > **variable ...**
 

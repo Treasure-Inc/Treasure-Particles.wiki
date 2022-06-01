@@ -194,7 +194,7 @@ __Examples:__
 > **chat (message)**
 
 * Examples
-  * `<green><b>DEBUG:</b> x={x} y={y}, z={z}`
+  * `chat <green><b>DEBUG:</b> x={x} y={y}, z={z}`
 
 ***
 
@@ -202,7 +202,7 @@ __Examples:__
 > **actionbar (message)**
 
 * Examples
-  * `<green><b>DEBUG:</b> x={x} y={y}, z={z}`
+  * `actionbar <green><b>DEBUG:</b> x={x} y={y}, z={z}`
 
 ***
 

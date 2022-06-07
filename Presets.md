@@ -1,3 +1,4 @@
+![](https://i.hizliresim.com/h2a0gqc.png)
 # Example
 `presets.yml`
 ```yml

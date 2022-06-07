@@ -33,12 +33,15 @@ effects:
 ``` 
 * `key` is unique to effect, it won't be showing up in-game except the */trelytra select* command.
   * Avoid using space or special characters.
+
 * `displayName` is the name that shows up in-game (GUIs). It could be any name, you can write anything you want, and no need to use unique names.
   * If you don't give your effect a display name, the plugin will display effect's key name automatically. 
+
 * `armorColor` represents the color that effect will use in GUI.
   * If you want animation, you can use **rainbow** or select a color scheme from colors.yml.
   * Or just copy a hex color and paste it.
   * Don't use color names like red, blue, etc. The code won't understand.
+
 * `permission` represents the permission needed for this effect.
 
 And that's it! You created a new effect. The next step is on the Creating New Effect page.

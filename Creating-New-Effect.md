@@ -1,3 +1,4 @@
+![](https://i.hizliresim.com/ioib9gu.png)
 # Example
 `effects.yml`
 ```yml

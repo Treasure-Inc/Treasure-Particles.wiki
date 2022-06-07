@@ -2,20 +2,21 @@
 `effects.yml`
 ```yml
 effects:
-  circle:
-    displayName: "Rainbow Circle"
+  rainbow-circle:
+    displayName: "%rainbow-circle"
     armorColor: "rainbow"
-    permission: "tre.circle"
-    variables: [ 'r', 'x','y' ]
+    permission: "%rainbow"
+    variables: [ 'r', 'x', 'y' ]
     enableCaching: true
+    interval: 1
     onTick:
-      interval: 1
-      times: 32
       do:
-        - variable r=2*{PI}*{i}/32
-        - variable x=cos({r})
-        - variable y=sin({r})
-        - particle [effect=redstone,direction=true,x={x},y={y},amount=10,from=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
+        times: 32
+        scripts:
+          - variable r=2*{PI}*{i}/32
+          - variable x=cos({r})
+          - variable y=sin({r})
+          - particle [effect=redstone,direction=true,x={x},y={y},amount=10,origin=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
 ```
 
 # Basics

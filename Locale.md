@@ -1,3 +1,4 @@
+![](https://i.hizliresim.com/s8h5fga.png)
 # Locale
 `config.yml`
 ```yml

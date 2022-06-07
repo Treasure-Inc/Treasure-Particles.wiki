@@ -142,8 +142,8 @@ effects:
 
 * Required args:
   * `effect`: particle name (see [ParticleEffect](https://github.com/ByteZ1337/ParticleLib/blob/master/src/main/java/xyz/xenondevs/particle/ParticleEffect.java))
-  * `from`: where the particle spawn from (values: head, feet)
-    * you can multiply the origin by adding *. For instance: `from=head*3` will multiply the location by 3.
+  * `origin`: where the particle spawn from (values: head, feet)
+    * you can multiply the origin by adding *. For instance: `origin=head*3` will multiply the location by 3.
 * Optional args:
   * `offset`: particle offset
     * Format: `offset={x=...,y=...,z=...}`

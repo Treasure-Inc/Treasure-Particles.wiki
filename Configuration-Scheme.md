@@ -44,4 +44,4 @@ effects:
 
 * `permission` represents the permission needed for this effect.
 
-And that's it! You created a new effect. The next step is on the Creating New Effect page.
+And that's it! You created a new effect. The next step is on the [Creating New Effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect) page.

@@ -1,3 +1,4 @@
+![](https://i.hizliresim.com/csozvx7.png)
 # Example
 `colors.yml`
 ```yml

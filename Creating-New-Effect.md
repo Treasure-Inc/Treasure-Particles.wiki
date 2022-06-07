@@ -2,20 +2,21 @@
 `effects.yml`
 ```yml
 effects:
-  circle:
-    displayName: "Rainbow Circle"
+  rainbow-circle:
+    displayName: "%rainbow-circle"
     armorColor: "rainbow"
-    permission: "trelytra.circle"
-    variables: [ 'r', 'x','y' ]
+    permission: "%rainbow"
+    variables: [ 'r', 'x', 'y' ]
     enableCaching: true
+    interval: 1
     onTick:
-      interval: 1
-      times: 32
       do:
-        - variable r=2*{PI}*{i}/32
-        - variable x=cos({r})
-        - variable y=sin({r})
-        - particle [effect=redstone,direction=true,x={x},y={y},amount=10,from=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
+        times: 32
+        scripts:
+          - variable r=2*{PI}*{i}/32
+          - variable x=cos({r})
+          - variable y=sin({r})
+          - particle [effect=redstone,direction=true,x={x},y={y},amount=10,origin=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
 ```
 
 On the previous page, we've created a new effect. Now you will learn how to spawn particles, play sounds, send action bar messages or add/edit variables.
@@ -26,7 +27,7 @@ First of all, you need to understand what is caching. For better optimization, w
 
 ```yml
 effects:
-  circle:
+  rainbow-circle:
     displayName: "Rainbow Circle"
     armorColor: "rainbow"
     enableCaching: true # add this for enable cache
@@ -34,7 +35,7 @@ effects:
 
 **Caution!**
 * This feature may break your effect.
-  * If the effect stops working properly when you enabled caching, just disable it.
+* If the effect stops working properly when you enabled caching, just disable it.
 
 # Permission
 
@@ -43,7 +44,7 @@ Adding permission to effect can be done in 2 ways
 1. Using hardcoded permission
 ```yml
 effects:
-  circle:
+  rainbow-circle:
     displayName: "Rainbow Circle"
     armorColor: "rainbow"
     permission: "trelytra.rainbow-circle"
@@ -52,7 +53,7 @@ effects:
 2. Getting permission by key from config.yml
 ```yml
 effects:
-  circle:
+  rainbow-circle:
     displayName: "Rainbow Circle"
     armorColor: "rainbow"
     permission: "%rainbow" # It will be replaced with the permission "rainbow" that is defined in the permissions section in `config.yml`
@@ -60,11 +61,11 @@ effects:
 
 # Variables
 
-TrElytra lets you add your effects easily and the most important part of adding effects is using variables. You must list your variables first for the plugin to define them.
+TreasureElytra lets you add your effects easily and the most important part of adding effects is using variables. You must list your variables first for the plugin to define them.
 
 ```yml
 effects:
-  circle:
+  rainbow-circle:
     displayName: "Rainbow Circle"
     variables: [ 'r', 'x', 'y' ] # put your variables in here
 ```
@@ -73,7 +74,7 @@ effects:
 * You may use numbers.
 
 **Note:**
-* The plugin will automatically add the `i` variable if you set the `times` option greater than 1. It represents the loop timer.
+* The plugin will automatically add the `i` variable. It represents the loop timer.
 
 ## Pre-defined Variables
   * `PI` = 3,14...
@@ -89,20 +90,21 @@ This is the part where we spawn particles, play sounds, send messages or update 
 
 ```yml
 effects:
-  circle:
+  rainbow-circle:
     displayName: "Rainbow Circle"
     variables: [ 'r', 'x','y' ]
+    interval: 1 # in ticks
     onTick:
-      interval: 1 # in ticks
-      times: 32 # how many times will 'do' lines invoke per tick (default=1)
-      postTimes: 1 # how many times will 'doPost' lines invoke per tick (default=1)
       do:
-        - variable r=2*{PI}*{i}/32
-        - variable x=cos({r})
-        - variable y=sin({r})
-        - particle [effect=redstone,direction=true,x={x},y={y},amount=10,from=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
+        times: 32 # how many times will 'do' lines invoke per tick (default=1)
+        scripts:
+          - variable r=2*{PI}*{i}/32
+          - variable x=cos({r})
+          - variable y=sin({r})
+          - particle [effect=redstone,direction=true,x={x},y={y},amount=10,origin=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
       doPost:
-        - sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=1]
+        scripts:
+          - sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=1]
 ```
 
 ## Script Types
@@ -143,16 +145,39 @@ effects:
   * `from`: where the particle spawn from (values: head, feet)
     * you can multiply the origin by adding *. For instance: `from=head*3` will multiply the location by 3.
 * Optional args:
-  * `offset`: particle offset (example: `offset=[x={x},y={y},z={z}]`)
-    * as you can see from the example, you must put the variable between `{}`
-  * `colorScheme`: select a color scheme from colors.yml or write rainbow for rainbow colors.
-    * `name` color scheme name
-    * `speed` color cycle speed (default = 1)
-    * `revertWhenDone` revert color cycle when it reaches the end (default = false)
+  * `offset`: particle offset
+    * Format: `offset={x=...,y=...,z=...}`
+    * Example: `particle [effect=flame,origin=feet,offset={x={x},y={y},z={z}}]`
+      * _as you can see from the example, you must put the variables between `{}`_
+
+  * `colorScheme`:
+    * `name`: color scheme name
+      * a color scheme from colors.yml
+      * pre-defined color schemes: `rainbow`, `random-note`
+    * `speed`: color cycle speed (default = 1)
+    * `revertWhenDone`: revert color cycle when it reaches the end (default = false)
+    * `note`: use true if effect is note
+    * `size`: color size
+      * works only when `note` is true
+      * 
+
   * `speed`: particle speed (default = 1)
+
+  * `size`: particle size (default = 0)
+
   * `amount`: particle amount (default = 0)
+
   * `direction`: use true if you want your effects rotate to player's direction (default = false)
+
   * `x,y,z`: example: `particle [effect=totem,x={x},y={y},z={z},direction=true]`
+
+  * `block`:
+    * Format: `block={material=...,data=...}`
+    * Example: `particle [effect=block_marker,origin=feet,block={material=red_wool}]`
+
+  * `item`:
+    * Format: `item={material=...,data=...}`
+    * Example: `particle [effect=item_crack,origin=feet,block={material=golden_apple}]`    
 
 ***
 
@@ -170,6 +195,23 @@ __Examples:__
   * Play sound when (`reverse` is equal to 1 and `x` is greater than 90) or (`reverse` is not equal to 1 and `x` is less than 0)
   * Otherwise, do nothing
 
+__Note:__
+* You cannot put a condition inside a condition but you can define a preset for that.
+  1. Create a preset in `presets.yml` (see [Creating Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets))
+  2. In your condition, put the preset into the correct place
+* Example
+
+`presets.yml`
+```yml
+reverse: "conditional (stepY>60) ? variable reverse=0 : none"
+```
+`effects.yml`
+```yml
+..
+scripts:
+  - "conditional (reverse==1) ? preset reverse : none"
+..
+```
 ***
 
 ### Presets
@@ -183,7 +225,7 @@ __Examples:__
 > **sound [...]**
 
 * `name`: sound name (example = `entity.arrow.hit_player`) 
-* `clientSide`: plays sound for only the player if true (default = true)
+* `clientSide`: plays sound only for the player if true (default = true)
 * `volume`: sound volume (default = 1)
 * `pitch`: sound pitch (default = 1)
 * Example: `sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=2]`

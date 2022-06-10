@@ -22,22 +22,6 @@ effects:
 
 On the previous page, we've created a new effect. Now you will learn how to spawn particles, play sounds, send action bar messages or add/edit variables.
 
-# Caching
-
-First of all, you need to understand what is caching. For better optimization, we added an option that calculates and caches all mathematical equations when the plugin is loaded. 
-
-```yml
-effects:
-  rainbow-circle:
-    displayName: "Rainbow Circle"
-    armorColor: "rainbow"
-    enableCaching: true # add this for enable cache
-```
-
-**Caution!**
-* This feature may break your effect.
-* If the effect stops working properly when you enabled caching, just disable it.
-
 # Permission
 
 Adding permission to effect can be done in 2 ways
@@ -59,6 +43,22 @@ effects:
     armorColor: "rainbow"
     permission: "%rainbow" # It will be replaced with the permission "rainbow" that is defined in the permissions section in `config.yml`
 ```
+
+# Caching
+
+First of all, you need to understand what is caching. For better optimization, we added an option that calculates and caches all mathematical equations when the plugin is loaded. 
+
+```yml
+effects:
+  rainbow-circle:
+    displayName: "Rainbow Circle"
+    armorColor: "rainbow"
+    enableCaching: true # add this for enable cache
+```
+
+**Caution!**
+* This feature may break your effect.
+* If the effect stops working properly when you enabled caching, just disable it.
 
 # Variables
 

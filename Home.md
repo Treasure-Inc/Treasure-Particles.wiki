@@ -5,6 +5,7 @@
 ## Effects
   * [Configuration scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Configuration-Scheme)
   * [Creating new effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect)
+    * [Permissions](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Creating-New-Effect#permission)
     * [Caching](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#caching)
     * [Variables](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#variables)
     * [Script Types](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#script-types)

@@ -1,15 +1,18 @@
 ![](https://i.hizliresim.com/ciiox5p.png)
 # Default Messages
->  Locale=en, Version=1.1.0
+>  Locale=en, Version=1.2.2
 
 `../TrElytra/messages/messages_en.yml`
 ```yml
-version: "1.1.0"
+version: "1.2.2"
 prefix: "<gradient:#A3BCF9:#576490>[TʀEʟʏᴛʀᴀ] <reset>"
 effect-no-permission: "<red>You don't have enough permission to use that effect!"
-effect-selected: "<aqua>Selected: %s"
+effect-selected: "<aqua>Selected:<reset> %s"
 effect-unknown: "<red>Couldn't find any effect with name %s."
 effect-toggle: "<gray>Elytra Effects: %s"
+effect-reset: "<gray>Elytra Effect: <red>OFF"
+effect-reset-other: "<gray>Elytra Effect (%s): <red>OFF"
+notifications: "<gray>Notifications: %s"
 reloading: "<yellow>Reloading TreasureElytra..."
 reloaded: "<green>Reloaded!"
 enabled: "<green>Enabled"
@@ -19,21 +22,42 @@ gui-title: "<aqua><b>Effects"
 gui-effect-selected: "<green>Selected!"
 gui-select-effect: "<dark_gray>• <green>Click to use this effect!"
 gui-reset-effect: "<yellow>Reset Effect"
+gui-reset-effect-current: "<gray>Current Effect: <gold>%s"
 gui-next-page: "<green>> Next Page"
 gui-previous-page: "<green>< Previous Page"
 gui-close: "<red>Close"
 effects:
   rainbow-circle: "<rainbow>Rainbow Circle"
+  rainbow-circle-transition: "<rainbow>Rainbow Circle <gray>v2"
+  rainbow-random: "<rainbow>Rainbow"
   rainbow-line: "<rainbow>Rainbow Line"
+  rainbow-flag: "<rainbow>Rainbow Flag"
   rainbow-spiral: "<rainbow>Rainbow Spiral"
+  spiral: "<#3A0CA3>Spiral"
+  rainbow-note: "<rainbow>Rainbow Notes"
+  random-note: "<#36d15f>Random Notes"
   line: "<gradient:red:blue>Triple Line"
   orbit: "<gradient:#FF8C42:#FF3C38>Orbit"
   parkour: "<b>Parkour!"
-  planor: "<gradient:green:dark_green>Planor"
+  planner: "<gradient:green:dark_green>Planner"
   beam: "<gray>Beam"
-  helix: "Helix"
+  helix: "<#fff0c7>Helix"
+  helix-rainbow: "<rainbow>Rainbow Helix"
   rain: "<blue>Rain"
   rocket: "<gray>Rocket"
+  red-tail: "<#a83252>Red Tail"
+  yellow-tail: "<#d1b536>Yellow Tail"
+  pink-tail: "<#f59fda>Pink Tail"
+  purple-tail: "<#7134eb>Purple Tail"
+  blue-tail: "<#2658ad>Blue Tail"
+  rainbow-tail: "<rainbow>Rainbow Tail"
+  pulse: "<gold>Pulse"
+  soul: "<#4254f5>Soul"
+  plane: "<#b58500>Plane"
+  heart: "<#f54242>Heart"
+  sonic: "<#65f5fc>Sonic"
+descriptions:
+  exclusive-19: "<gray><b>Required Version</b> <gold>1.19"
 ```
 
 # Notes

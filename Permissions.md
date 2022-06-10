@@ -4,9 +4,15 @@
 `config.yml`
 ```yml
 permissions:
-  menu: "trelytra.menu" # Permission for base command (1)
-  admin: "trelytra.admin" # Permission for admin commands (e.g. /trelytra reload)
-  rainbow: "trelytra.rainbow" # Permission for rainbow effects (2)
+  # General
+  menu: "trelytra.menu"
+  admin: "trelytra.admin"
+  changelog: "trelytra.changelog"
+  debug: "trelytra.debug"
+  # Effects
+  rainbow: "trelytra.rainbow"
+  tail: "trelytra.tail"
+  sonic: "trelytra.sonic"
 ```
 
 ## Notes

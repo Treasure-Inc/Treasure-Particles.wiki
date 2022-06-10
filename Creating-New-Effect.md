@@ -156,29 +156,53 @@ effects:
       * a color scheme from colors.yml
       * pre-defined color schemes: `rainbow`, `random-note`
     * `speed`: color cycle speed (default = 1)
+      * Format: `speed=<FLOAT>`
+      * Example: `speed=0.1`
     * `revertWhenDone`: revert color cycle when it reaches the end (default = false)
-    * `note`: use true if effect is note
+      * Format: `revertWhenDone=<BOOLEAN>`
+      * Example: `revertWhenDone=true`
+    * `note`: determines note color if the particle effect is `note`
+      * Format: `note=<BOOLEAN>`
+      * Example: `note=true`
     * `size`: color size
       * works only when `note` is true
-      * 
+      * you can define range like `size=3..19` 
 
   * `speed`: particle speed (default = 1)
+    * Format: `speed=<FLOAT>`
+    * Example: `speed=2.5`
 
-  * `size`: particle size (default = 0)
+  * `size`: particle size (default = 1)
+    * Format: `size=<FLOAT>`
+    * Example: `size=1.5`
 
   * `amount`: particle amount (default = 0)
+    * Format: `amount=<INTEGER>`
+    * Example: `amount=10`
 
   * `direction`: use true if you want your effects rotate to player's direction (default = false)
+    * Format: `direction=<BOOLEAN>`
+    * Example: `direction=true`
 
   * `x,y,z`: example: `particle [effect=totem,x={x},y={y},z={z},direction=true]`
 
   * `block`:
-    * Format: `block={material=...,data=...}`
+    * Format: `block={material=<MATERIAL>,data=<BYTE>}` (see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html))
     * Example: `particle [effect=block_marker,origin=feet,block={material=red_wool}]`
 
   * `item`:
-    * Format: `item={material=...,data=...}`
+    * Format: `item={material=<MATERIAL>,data=<BYTE>}` (see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html))
     * Example: `particle [effect=item_crack,origin=feet,block={material=golden_apple}]`    
+
+  * `roll`:
+    * **Only works with `sculk_charge` effect**
+    * Format: `roll=<FLOAT>`
+    * Example: `roll=0.1`
+  
+  * `delay`:
+    * **Only works with `shriek` effect**
+    * Format: `delay=<INTEGER>`
+    * Example: `delay=10`
 
 ***
 

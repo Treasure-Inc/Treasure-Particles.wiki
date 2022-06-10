@@ -46,7 +46,7 @@ effects:
 
 # Caching
 
-First of all, you need to understand what is caching. For better optimization, we added an option that calculates and caches all mathematical equations when the plugin is loaded. 
+For better optimization, we added an option that calculates and caches all mathematical equations when the plugin is loaded. 
 
 ```yml
 effects:

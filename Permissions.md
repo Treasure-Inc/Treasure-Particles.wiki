@@ -8,6 +8,7 @@ permissions:
   menu: "trelytra.menu" # Base command permission
   admin: "trelytra.admin" # Admin commands permission
   changelog: "trelytra.changelog" # Changelog command permission
+  notification: "trelytra.notification" # Notification (and notification command) permission
   debug: "trelytra.debug" # Debug command permission
   # Effects
   rainbow: "trelytra.rainbow" # Permission for rainbow effects group
@@ -20,4 +21,4 @@ permissions:
 2. You can define your permissions in config.yml and use them in your effects
     - In `config.yml`, put your permission into the permissions section with a unique key
     - Then, in `effects.yml`, set the permission value to "%key"
-    - Recommended if you want to give same permission to several effects
+    - **Recommended if you want to give same permission to several effects**

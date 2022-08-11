@@ -191,8 +191,9 @@ effects:
     * Example: `particle [effect=block_marker,origin=feet,block={material=red_wool}]`
 
   * `item`:
-    * Format: `item={material=<MATERIAL>,data=<BYTE>}` (see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html))
+    * Format: `item={material=<MATERIAL>,data=<INTEGER>}` (see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html))
     * Example: `particle [effect=item_crack,origin=feet,block={material=golden_apple}]`    
+    * Example (CustomModelData): `particle [effect=item_crack,origin=feet,block={material=paper;data=1}]`    
 
   * `roll`:
     * **Only works with `sculk_charge` effect**

@@ -58,7 +58,7 @@ effects:
 
 **Caution!**
 * This feature may break your effect.
-* If the effect stops working properly when you enabled caching, just disable it.
+* If the effect stops working correctly when you enabled caching, just disable it.
 
 # Variables
 
@@ -87,7 +87,7 @@ effects:
 
 # On Tick
 
-This is the part where we spawn particles, play sounds, send messages or update our variables.
+This is where we spawn particles, play sounds, send messages or update our variables.
 
 ```yml
 effects:
@@ -106,6 +106,34 @@ effects:
       doPost:
         scripts:
           - sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=1]
+```
+
+## Tick Handlers
+
+* You can create as many tick handlers as you want.
+* You can use any word for naming the tick handlers 
+* Example:
+
+```yml
+effects:
+  rainbow-circle:
+    displayName: "Rainbow Circle"
+    variables: [ 'r', 'x', 'y' ]
+    interval: 1 # in ticks
+    onTick:
+      spawnParticle:
+        times: 32
+        scripts:
+          - variable r=2*{PI}*{i}/32
+          - variable x=cos({r})
+          - variable y=sin({r})
+          - particle [effect=redstone,direction=true,x={x},y={y},amount=10,origin=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
+      playSound:
+        scripts:
+          - sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=1]
+      sendActionBar:
+        scripts:
+          - actionbar <rainbow><b>COOL RAINBOW EFFECT!
 ```
 
 ## Script Types
@@ -141,11 +169,13 @@ effects:
 ### Spawn Particle
 > **particle [...]**
 
-* Required args:
+* **Required args**:
   * `effect`: particle name (see [ParticleEffect](https://github.com/ByteZ1337/ParticleLib/blob/master/src/main/java/xyz/xenondevs/particle/ParticleEffect.java))
   * `origin`: where the particle spawn from (values: head, feet)
-    * you can multiply the origin by adding *. For instance: `origin=head*3` will multiply the location by 3.
-* Optional args:
+    * you can multiply the origin by adding `*`.
+    * for instance, `origin=head*3` will multiply the location by 3
+
+* **Optional args**:
   * `offset`: particle offset
     * Format: `offset={x=...,y=...,z=...}`
     * Example: `particle [effect=flame,origin=feet,offset={x={x},y={y},z={z}}]`
@@ -153,38 +183,52 @@ effects:
 
   * `colorScheme`:
     * `name`: color scheme name
-      * a color scheme from colors.yml
-      * pre-defined color schemes: `rainbow`, `random-note`
-    * `speed`: color cycle speed (default = 1)
+      * Format: `name=<STRING>`
+        * type a color scheme key from colors.yml
+        * pre-defined color schemes:
+        1. `rainbow`
+        2. `random-note`
+    * `speed`: color cycle speed
+      * Default: `1`
       * Format: `speed=<FLOAT>`
       * Example: `speed=0.1`
-    * `revertWhenDone`: revert color cycle when it reaches the end (default = false)
+    * `revertWhenDone`: revert color cycle when it reaches the end
+      * Default: `false`
       * Format: `revertWhenDone=<BOOLEAN>`
       * Example: `revertWhenDone=true`
     * `note`: determines note color if the particle effect is `note`
+      * Default: `false`
       * Format: `note=<BOOLEAN>`
       * Example: `note=true`
     * `size`: color size
+      * Default: `0..24`
       * works only when `note` is true
       * you can define range like `size=3..19` 
 
-  * `speed`: particle speed (default = 1)
+  * `speed`: particle speed
+    * Default: `1`
     * Format: `speed=<FLOAT>`
     * Example: `speed=2.5`
 
-  * `size`: particle size (default = 1)
+  * `size`: particle size
+    * Default: `1`
     * Format: `size=<FLOAT>`
     * Example: `size=1.5`
 
-  * `amount`: particle amount (default = 0)
+  * `amount`: particle amount
+    * Default: `0`
     * Format: `amount=<INTEGER>`
     * Example: `amount=10`
 
-  * `direction`: use true if you want your effects rotate to player's direction (default = false)
+  * `direction`: use true if you want your effects to rotate to the player's direction
+    * Default: `false`
     * Format: `direction=<BOOLEAN>`
     * Example: `direction=true`
+    * _this will apply to offset too_
 
-  * `x,y,z`: example: `particle [effect=totem,x={x},y={y},z={z},direction=true]`
+  * `x`: example: `particle [effect=totem,x={x},y={y},z={z},direction=true]`
+  * `y`: example: `particle [effect=totem,x=-{x},y={y},z=-{z},direction=true]`
+  * `z`: example: `particle [effect=totem,x={x},y=2,z={z},direction=true]`
 
   * `block`:
     * Format: `block={material=<MATERIAL>,data=<BYTE>}` (see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html))
@@ -196,12 +240,12 @@ effects:
     * Example (CustomModelData): `particle [effect=item_crack,origin=feet,block={material=paper;data=1}]`    
 
   * `roll`:
-    * **Only works with `sculk_charge` effect**
+    * **Only works with the `sculk_charge` effect [1.19+]**
     * Format: `roll=<FLOAT>`
     * Example: `roll=0.1`
   
   * `delay`:
-    * **Only works with `shriek` effect**
+    * **Only works with `shriek` effect [1.19+]**
     * Format: `delay=<INTEGER>`
     * Example: `delay=10`
 
@@ -222,10 +266,11 @@ __Examples:__
   * Otherwise, do nothing
 
 __Note:__
+* You must put the conditions between `()`
 * You cannot put a condition inside a condition but you can define a preset for that.
-  1. Create a preset in `presets.yml` (see [Creating Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets))
-  2. In your condition, put the preset into the correct place
-* Example
+  * Create a preset in `presets.yml` (see [Creating Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets))
+  * In your condition, put the preset into the correct place
+  * Example
 
 `presets.yml`
 ```yml

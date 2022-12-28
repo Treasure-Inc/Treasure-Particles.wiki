@@ -20,7 +20,8 @@
 
 ## Configuration
 
-* [General](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/General-Config)
+* [General Options](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/General-Config)
+* [GUI Animation/Elements](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/GUI-Config)
 * [Permissions](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Permissions)
-* [Locale](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Locale) 
-* [Messages](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Messages)
+
+## [Translations](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Translations)

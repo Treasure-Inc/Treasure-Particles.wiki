@@ -95,6 +95,7 @@ icon:
   glow: true
 ```
 \**see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)*
+
 ---
 ### description
 `description` represents the description message for this effect.

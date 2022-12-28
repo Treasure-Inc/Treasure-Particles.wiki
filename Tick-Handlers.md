@@ -3,7 +3,7 @@ Tick Handlers are the section where scripts are written. In addition, the number
 
 ```yml
 tickHandler:
-  times: ?? # Optional, default value is 1 
+  times: <INTEGER> # Optional, default value is 1 
   scripts:
     - ...
     - ...

@@ -93,20 +93,20 @@
 > **conditional (condition) ? execute-if-condition-is-true : execute-if-condition-is-false**
 
 __Examples:__
-* conditional (timer>=20) ? variable timer=0 : variable timer+=1
-  * Set `timer` to 0 when `timer` is greater than or equal to 20
-  * Add 1 to `timer` when `timer` is less than 20
-* conditional (reverse==1 && x>90) ? variable reverse=0 : none
-  * Set `reverse` to 0 when `reverse` is equal to 1 and `x` is greater than 90
+* `conditional (timer>=20) ? variable timer=0 : variable timer+=1`
+  * Set *timer* to 0 when *timer* is greater than or equal to 20
+  * Add 1 to `timer` when *timer* is less than 20
+* `conditional (reverse==1 && x>90) ? variable reverse=0 : none`
+  * Set *reverse* to 0 when *reverse* is equal to 1 and *x* is greater than 90
   * Otherwise, do nothing
-* conditional ((reverse==1 && x>90) || (reverse!=1 && x<0)) ? preset play-sound : none
-  * Play sound when (`reverse` is equal to 1 and `x` is greater than 90) or (`reverse` is not equal to 1 and `x` is less than 0)
+* `conditional ((reverse==1 && x>90) || (reverse!=1 && x<0)) ? preset play-sound : none`
+  * Play sound when (*reverse* is equal to 1 and *x* is greater than 90) or (*reverse* is not equal to 1 and *x* is less than 0)
   * Otherwise, do nothing
 
 __Note:__
 * You must put the conditions between `()`
 * You cannot put a condition inside a condition but you can define a preset for that.
-  * Create a preset in `presets.yml` (see [Creating Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets))
+  * Create a preset in `presets.yml` (see [Presets](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Presets))
   * In your condition, put the preset into the correct place
   * Example
 

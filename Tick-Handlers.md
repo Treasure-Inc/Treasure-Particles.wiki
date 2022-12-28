@@ -20,7 +20,7 @@ effects:
   example-effect:
     displayName: "%example"
     variables: [ 'r', 'x','y' ]
-    interval: 1
+    interval: 10 # in ticks
     onTick:
       tickHandler1:
         times: 32 # how many times will 'do' lines invoke
@@ -38,7 +38,7 @@ effects:
   rainbow-circle:
     displayName: "Rainbow Circle"
     variables: [ 'r', 'x', 'y' ]
-    interval: 1 # in ticks
+    interval: 1
     onTick:
       spawnParticle:
         times: 32

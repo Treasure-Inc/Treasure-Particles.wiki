@@ -1,12 +1,15 @@
 ## Description
 Tick Handlers are the section where scripts are written. In addition, the number of times these scripts are run can also be set. Any number of Tick Handlers can be added, with the one added at the beginning running first (order sensitive).
 
+Tick Handlers should be written inside the onTick section.
+
 ```yml
-tickHandler:
-  times: <INTEGER> # Optional, default value is 1 
-  scripts:
-    - ...
-    - ...
+onTick:
+  exampleTickHandler:
+    times: <INTEGER> # Optional, default value is 1 
+    scripts:
+      - ...
+      - ...
 ```
 
 ## Examples

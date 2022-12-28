@@ -20,7 +20,7 @@ effects:
           - particle [effect=redstone,direction=true,x={x},y={y},amount=10,origin=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
 ```
 
-* (Caching)[https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Caching]
+* [Caching](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Caching)
 
 # Variables
 

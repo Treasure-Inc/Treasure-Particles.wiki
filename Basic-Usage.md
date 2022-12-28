@@ -109,4 +109,4 @@ description:
 ```
 
 ---
-The next step is on the [Creating New Effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect) page.
+The next step is on the [Creating Effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-Effect) page.

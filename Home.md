@@ -3,12 +3,12 @@
 ![TreasureElytra Wiki](https://i.hizliresim.com/nu1003c.png)
 
 ## Effects
-  * [Basic Usage](https://github.com/ItsZypec/Treasure-Elytra/wiki/Basic-Usage)
-  * [Creating new effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect)
-    * [Permissions](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Creating-New-Effect#permission)
-    * [Caching](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#caching)
-    * [Variables](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#variables)
-    * [Script Types](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#script-types)
+### [Basic Usage](https://github.com/ItsZypec/Treasure-Elytra/wiki/Basic-Usage)
+* [Permissions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Basic-Usage#permission)
+### [Creating Effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-Effect)
+* [Caching](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#caching)
+* [Variables](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#variables)
+* [Script Types](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#script-types)
 
 ### Presets
   * [Creating presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets)

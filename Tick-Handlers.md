@@ -2,11 +2,13 @@
 Tick Handlers are the section where scripts are written. In addition, the number of times these scripts are run can also be set. Any number of Tick Handlers can be added, with the one added at the beginning running first (order sensitive).
 
 Tick Handlers should be written inside the onTick section.
+You can also change the interval of the effect.
 
 ```yml
+interval: <INTEGER> # In ticks, default=1
 onTick:
   exampleTickHandler:
-    times: <INTEGER> # Optional, default value is 1 
+    times: <INTEGER> # Optional, default=1 
     scripts:
       - ...
       - ...

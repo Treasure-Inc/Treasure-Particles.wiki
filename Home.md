@@ -5,9 +5,9 @@ Welcome to the **Treasure Elytra** wiki page! To learn how to create the desired
 ### [Basic Usage](https://github.com/ItsZypec/Treasure-Elytra/wiki/Basic-Usage)
 * [Permissions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Basic-Usage#permission)
 ### [Creating Effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-Effect)
-* [Caching](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#caching)
-* [Variables](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#variables)
-* [Script Types](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#script-types)
+* [Caching](https://github.com/ItsZypec/Treasure-Elytra/wiki/Caching)
+* [Variables](https://github.com/ItsZypec/Treasure-Elytra/wiki/Variables)
+* [Script Types](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types)
 
 ### [Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets)
 

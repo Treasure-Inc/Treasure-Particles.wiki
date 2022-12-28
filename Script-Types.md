@@ -1,4 +1,4 @@
-## Contents
+# Contents
 
 1. [Variables](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Edit-Variable)
 2. [Particles](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Spawn-Particle)
@@ -11,7 +11,7 @@
 9. [None](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#None)
 10. [Return](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Return)
 
-# Edit Variable
+## Edit Variable
 > **variable ...**
 
 1. Write the name of the variable which you wanna update.
@@ -34,7 +34,7 @@
 
 ***
 
-# Spawn Particle 
+## Spawn Particle 
 > **particle [args]**
 
 | Arg | Description | Format | Example | Required/Optional(default value) | Exclusive |
@@ -89,7 +89,7 @@
 
 ***
 
-# Conditions
+## Conditions
 > **conditional (condition) ? execute-if-condition-is-true : execute-if-condition-is-false**
 
 __Examples:__
@@ -124,7 +124,7 @@ scripts:
 
 ***
 
-# Presets
+## Presets
 > **preset (key)**
 
 * `key`: preset key (defined in presets.yml) 
@@ -132,7 +132,7 @@ scripts:
 
 ***
 
-# Play Sound
+## Play Sound
 > **sound [...]**
 
 * `name`: sound name (example = `entity.arrow.hit_player`) 
@@ -143,21 +143,21 @@ scripts:
 
 ***
 
-# Chat Message
+## Chat Message
 > **chat (message)**
 
 * Example: `chat <green><b>DEBUG:</b> x={x} y={y}, z={z}`
 
 ***
 
-# Actionbar
+## Actionbar
 > **actionbar (message)**
 
 * Example: `actionbar <green><b>DEBUG:</b> x={x} y={y}, z={z}`
 
 ***
 
-# Title
+## Title
 > **title title=(title) &&& subtitle=(subtitle) &&& fadeIn=(fadeIn) &&& stay=(stay) && fadeOut=(fadeOut)**
 
 * Examples
@@ -166,14 +166,14 @@ scripts:
 
 ***
 
-### None
+## None
 > **none**
 
 * Does nothing
 
 ***
 
-### Return
+## Return
 > **return**
 
 * When `return` is executed, further lines won't be executed

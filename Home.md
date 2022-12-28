@@ -3,7 +3,7 @@
 ![TreasureElytra Wiki](https://i.hizliresim.com/nu1003c.png)
 
 ## Effects
-  * [Configuration scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Configuration-Scheme)
+  * [Basic Usage](https://github.com/ItsZypec/Treasure-Elytra/wiki/Basic-Usage)
   * [Creating new effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect)
     * [Permissions](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Creating-New-Effect#permission)
     * [Caching](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-New-Effect#caching)

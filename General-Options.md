@@ -1,5 +1,7 @@
 ![](https://i.hizliresim.com/s8h5fga.png)
-# Notifications & GUI Animations
+# Description
+You can change the locale, toggle notifications, or toggle automatic configuration updates via *config.yml*.
+
 `config.yml`
 ```yml
 version: "1.3.0"

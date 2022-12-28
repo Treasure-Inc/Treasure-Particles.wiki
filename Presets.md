@@ -2,7 +2,7 @@
 # Description
 You can add scripts that you frequently use in effects to the presets.yml file and use them as presets. Additionally, you must use presets to add nested conditions in conditional scripts.
 
-* *see [Preset Script](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Preset)*
+* *see [Preset Script](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Presets)*
 
 # Example
 `presets.yml`

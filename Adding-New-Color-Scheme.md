@@ -1,24 +1,42 @@
 ![](https://i.hizliresim.com/csozvx7.png)
-# Example
+# Description
+To create a color scheme, copy the hex codes of the desired colors and paste them into the list. The larger the size value, the slower/softer the transition between colors will be.
+
+# Examples
 `colors.yml`
 ```yml
-version: "1.2.0"
+# Do not change!
+version: "1.3.0"
 colors:
-  redtoblue:
+  gradient-red-to-blue:
     values: [ "#FC5C7D", "#6A82FB" ]
     size: 50
-  gradient1:
+  gradient-red-yellow-blue:
     values: [ "#6699CC", "#FFF275", "#FF8C42", "#FF3C38", "#A23E48" ]
     size: 100
-  gradient2:
+  gradient-white-to-gray:
     values: [ "#FFFFFF", "#89918b" ]
     size: 20
-  gradient3:
+  gradient-red-to-gold:
     values: [ "#d13636", "#d16536" ]
     size: 20
-  gradient4:
+  gradient-aqua-to-brown:
     values: [ "#2e1c1a", "#4254f5" ]
     size: 20
+  gradient-dark-aqua-to-black:
+    values: [ "#3449eb", "#10174f", "#111530" ]
+  gradient-spiral:
+    values: [ "#F72585", "#B5179E", "#7209B7", "#560BAD", "#480CA8", "#3A0CA3", "#3F37C9", "#4361EE", "#4895EF", "#4CC9F0" ]
+    size: 50
+  heart:
+    values: [ '#f54242', '#fc9090' ]
+    size: 7
+  rocket:
+    values: [ '#5bf5c7', '#42ff75', "#0eb33b", "#0eb381" ]
+    size: 10
+  christmas:
+    values: [ '#ef233c', '#d5f2e3', '#73ba9b', '#003e1f', '#d90429', '#823a14' ]
+    size: 30
 ```
 
 

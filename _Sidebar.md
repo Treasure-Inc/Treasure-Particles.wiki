@@ -4,7 +4,7 @@
 ## Effects
 
 * [Basic Usage](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Basic-Usage)
-* [Creating new effect](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Creating-New-Effect)
+* [Tick Handlers](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Tick-Handlers)
 
 ### Presets
 

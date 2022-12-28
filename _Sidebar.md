@@ -8,6 +8,7 @@
   * [Caching](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Caching)
   * [Variables](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Variables)
   * [Tick Handlers](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Tick-Handlers)
+  * [Script Types](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types)
 
 ### Presets
 

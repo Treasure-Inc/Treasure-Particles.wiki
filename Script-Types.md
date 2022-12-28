@@ -1,13 +1,13 @@
 ## Contents
 
-1. [Variables](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Edit-Variable)
-2. [Particles](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Spawn-Particle)
-3. [Conditions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Conditions)
-4. [Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Presets)
-5. [Play Sound](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Play-Sound)
-6. [Chat Message](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Chat-Message)
-7. [Actionbar Message](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Actionbar)
-8. [Title Message](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Title)
+1. [Variables](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Edit-Variable)
+2. [Particles](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Spawn-Particle)
+3. [Conditions](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Conditions)
+4. [Presets](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Presets)
+5. [Play Sound](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Play-Sound)
+6. [Chat Message](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Chat-Message)
+7. [Actionbar Message](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Actionbar)
+8. [Title Message](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Title)
 9. [None](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#None)
 10. [Return](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Return)
 
@@ -20,7 +20,7 @@
 
 * Supported functions
   * Trigonometric functions: `sin(x)`, `cos(x)`, `tan(x)`, `cot(x)`, `sec(x)`, `cosec(x)`, `asin(x)`, `acos(x)`
-  * Square Root: `sqrt(x)`
+  * Square root: `sqrt(x)`
   * Power: `^`
   * [atan2](https://en.wikipedia.org/wiki/Atan2): `atan(x,y)`, 
   * Absolute value: `abs(x)`
@@ -44,14 +44,14 @@
 | x         | particle location | `x=<DECIMAL>` *or* `x=<VARIABLE>` | `x={x}` | Optional *(default: 0)* |*|
 | y         | particle location | `y=<DECIMAL>` *or* `y=<VARIABLE>` | `y=-1`  | Optional *(default: 0)* |*|
 | z         | particle location | `z=<DECIMAL>` *or* `z=<VARIABLE>` | `z=1`   | Optional *(default: 0)* |*|
-| offset    | particle offset                             | `offset={x=...,y=...,z=...}` | `offset={x={x},y={y},z={z}}`   | Optional          |*|
+| offset    | particle offset                             | `offset={x=...;y=...;z=...}` | `offset={x={x};y={y};z={z}}`   | Optional          |*|
 | direction | rotate the effect to the player's direction | `direction=<BOOLEAN>`        | `direction=true` | Optional *(default: false)*     |*|
 | color     | color scheme name or hex color code         | *see below*                  | *see below*                    | Optional          |*|
 | speed     | particle speed                              | `speed=<FLOAT>`              | `speed=2.5`      | Optional *(default: 1)*         |*|
 | size      | particle size                               | `size=<FLOAT>`               | `size=1.5`       | Optional *(default: 1)*         |*|
 | amount    | particle amount                             | `amount=<INTEGER>`           | `amount=10`      | Optional *(default: 0)*         |*|
-| block     | block data | `block={material=<MATERIAL>,data=<BYTE>}` (**) | `block={material=red_wool}` | Optional |*block_crack*, *block_dust* *block_marker*, *falling_dust* |
-| item      | item data | `item={material=<MATERIAL>,data=<INTEGER>}` (**) | `block={material=paper;data=1}` (CustomModelData=1) | Optional | *item_crack* |
+| block     | block data | `block={material=<MATERIAL>;data=<BYTE>}` (**) | `block={material=red_wool}` | Optional |*block_crack*, *block_dust* *block_marker*, *falling_dust* |
+| item      | item data | `item={material=<MATERIAL>;data=<INTEGER>}` (**) | `block={material=paper;data=1}` (CustomModelData=1) | Optional | *item_crack* |
 | roll      | roll data | `roll=<FLOAT>` | `roll=0.1` | Optional | *sculk_charge* |
 | delay     | delay data | `delay=<INTEGER>` | `delay=10` | Optional | *shriek* |
 

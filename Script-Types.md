@@ -28,9 +28,9 @@
 |-----------|---------------------------------------------|------------------------------|--------------------------------|-------------------|-|
 | effect    | [particle](https://github.com/ByteZ1337/ParticleLib/blob/master/src/main/java/xyz/xenondevs/particle/ParticleEffect.java) name                               | `effect=<PARTICLE>`          | `effect=redstone`              | **Required**      |*|
 | origin    | where the particle spawns from              | `origin=<HEAD/FEET/WORLD>` (*)           | `origin=feet`                  | **Required**      |*|
-| x         | particle location | `x=<DECIMAL> or x=<VARIABLE>` | `x={x}` | Optional *(default: 0)* |*|
-| y         | particle location | `y=<DECIMAL> or y=<VARIABLE>` | `y=-1`  | Optional *(default: 0)* |*|
-| z         | particle location | `z=<DECIMAL> or z=<VARIABLE>` | `z=1`   | Optional *(default: 0)* |*|
+| x         | particle location | `x=<DECIMAL>` *or* `x=<VARIABLE>` | `x={x}` | Optional *(default: 0)* |*|
+| y         | particle location | `y=<DECIMAL>` *or* `y=<VARIABLE>` | `y=-1`  | Optional *(default: 0)* |*|
+| z         | particle location | `z=<DECIMAL>` *or* `z=<VARIABLE>` | `z=1`   | Optional *(default: 0)* |*|
 | offset    | particle offset                             | `offset={x=...,y=...,z=...}` | `offset={x={x},y={y},z={z}}`   | Optional          |*|
 | direction | rotate the effect to the player's direction | `direction=<BOOLEAN>`        | `direction=true` | Optional *(default: false)*     |*|
 | color     | color scheme name or hex color code         | *see below*                  | *see below*                    | Optional          |*|

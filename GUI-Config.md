@@ -37,11 +37,12 @@ gui:
       slot: 45 # (**)
       item:
         material: PAPER # (*)
-        customModelData: 2 (*)
+        customModelData: 2
     close: # Close button item
       slot: 49 # (**)
       item:
         material: BARRIER # (*)
+        glow: true
     reset: # Reset effects button item
       slot: 50 # (**)
       item:

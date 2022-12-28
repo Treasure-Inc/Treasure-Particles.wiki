@@ -20,21 +20,7 @@ effects:
           - particle [effect=redstone,direction=true,x={x},y={y},amount=10,origin=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
 ```
 
-# Caching
-
-For better optimization, we added an option that calculates and caches all mathematical equations when the plugin is loaded. 
-
-```yml
-effects:
-  rainbow-circle:
-    displayName: "Rainbow Circle"
-    armorColor: "rainbow"
-    enableCaching: true # add this for enable cache
-```
-
-**Caution!**
-* This feature may break your effect.
-* If the effect stops working correctly when you enabled caching, just disable it.
+* (Caching)[https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Caching]
 
 # Variables
 

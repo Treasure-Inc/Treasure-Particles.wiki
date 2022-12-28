@@ -10,7 +10,7 @@ effects:
     displayName: "%rainbow-circle"
     armorColor: "rainbow"
     permission: "%rainbow-effects"
-    variables: [ 'r', 'x', 'y' ]
+    variables: [ 'r', 'x', 'y' ] (*)
 ```
 
 ## Pre-defined Variables

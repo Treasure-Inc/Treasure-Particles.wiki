@@ -10,14 +10,14 @@ Welcome to the **Treasure Elytra** wiki page! To learn how to create the desired
 * [Tick Handlers](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Tick-Handlers)
   * [Script Types](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types)
 
-### [Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets)
+### [Presets](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Presets)
 
-# [Color Schemes](https://github.com/ItsZypec/Treasure-Elytra/wiki/Adding-New-Color-Scheme)
+# [Color Schemes](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Adding-New-Color-Scheme)
 
 # Configuration
-  * [General Options](https://github.com/ItsZypec/Treasure-Elytra/wiki/General-Config)
-  * [GUI Animations/Elements](https://github.com/ItsZypec/Treasure-Elytra/wiki/GUI-Config)
-  * [Locale](https://github.com/ItsZypec/Treasure-Elytra/wiki/Locale)
-  * [Permissions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Permissions)
+  * [General Options](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/General-Config)
+  * [GUI Animations/Elements](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/GUI-Config)
+  * [Locale](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Locale)
+  * [Permissions](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Permissions)
   
-# [Translations](https://github.com/ItsZypec/Treasure-Elytra/wiki/Messages)
+# [Translations](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Translations)

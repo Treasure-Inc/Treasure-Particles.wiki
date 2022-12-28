@@ -24,56 +24,10 @@ effects:
 
 ## [Variables](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Variables)
 
-# On Tick
+## [Tick Handlers](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Tick-Handlers)
 
 This is where we spawn particles, play sounds, send messages or update our variables.
 
-```yml
-effects:
-  rainbow-circle:
-    displayName: "Rainbow Circle"
-    variables: [ 'r', 'x','y' ]
-    interval: 1 # in ticks
-    onTick:
-      do:
-        times: 32 # how many times will 'do' lines invoke per tick (default=1)
-        scripts:
-          - variable r=2*{PI}*{i}/32
-          - variable x=cos({r})
-          - variable y=sin({r})
-          - particle [effect=redstone,direction=true,x={x},y={y},amount=10,origin=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
-      doPost:
-        scripts:
-          - sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=1]
-```
-
-## Tick Handlers
-
-* You can create as many tick handlers as you want.
-* You can use any word for naming the tick handlers 
-* Example:
-
-```yml
-effects:
-  rainbow-circle:
-    displayName: "Rainbow Circle"
-    variables: [ 'r', 'x', 'y' ]
-    interval: 1 # in ticks
-    onTick:
-      spawnParticle:
-        times: 32
-        scripts:
-          - variable r=2*{PI}*{i}/32
-          - variable x=cos({r})
-          - variable y=sin({r})
-          - particle [effect=redstone,direction=true,x={x},y={y},amount=10,origin=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
-      playSound:
-        scripts:
-          - sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=1]
-      sendActionBar:
-        scripts:
-          - actionbar <rainbow><b>COOL RAINBOW EFFECT!
-```
 
 ## Script Types
 

@@ -1,3 +1,16 @@
+## Contents
+
+1. [Variables](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Edit-Variable)
+2. [Particles](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Spawn-Particle)
+3. [Conditions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Conditions)
+4. [Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Presets)
+5. [Play Sound](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Play-Sound)
+6. [Chat Message](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Chat-Message)
+7. [Actionbar Message](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Actionbar)
+8. [Title Message](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Title)
+9. [None](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#None)
+10. [Return](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Return)
+
 # Edit Variable
 > **variable ...**
 

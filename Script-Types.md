@@ -58,7 +58,7 @@
 (*) *you can multiply the origin by adding `*`*
 * for instance, `origin=head*3` will multiply the location by 3
 
-(**) _see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)_
+(**) *see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)*
 
 **Color format/examples:**
 * Format (Hex Color): `color=<HEX>` *(without #)*

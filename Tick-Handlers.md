@@ -20,32 +20,9 @@ effects:
           - particle [effect=redstone,direction=true,x={x},y={y},amount=10,origin=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
 ```
 
-* [Caching](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Caching)
+## [Caching](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Caching)
 
-# Variables
-
-TreasureElytra lets you add your effects easily and the most important part of adding effects is using variables. You must list your variables first for the plugin to define them.
-
-```yml
-effects:
-  rainbow-circle:
-    displayName: "Rainbow Circle"
-    variables: [ 'r', 'x', 'y' ] # put your variables in here
-```
-
-* Never use space or special characters.
-* You may use numbers.
-
-**Note:**
-* The plugin will automatically add the `i` variable. It represents the loop timer.
-
-## Pre-defined Variables
-  * `PI` = 3,14...
-  * `RANDOM` = random decimal between 0-1
-  * `TICK` = game tick
-  * `playerYaw` = player's yaw
-  * `playerPitch` = player's pitch
-  * `playerX`, `playerY`, `playerZ` = player's x,y,z locations 
+## [Variables](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Variables)
 
 # On Tick
 

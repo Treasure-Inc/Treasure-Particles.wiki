@@ -94,7 +94,7 @@ icon:
   amount: 34
   glow: true
 ```
-- \*(see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html))
+\**see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)*
 ---
 ### description
 `description` represents the description message for this effect.

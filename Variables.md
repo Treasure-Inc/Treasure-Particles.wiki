@@ -11,7 +11,6 @@ effects:
     armorColor: "rainbow"
     permission: "%rainbow-effects"
     variables: [ 'r', 'x', 'y' ]
-...
 ```
 
 ## Pre-defined Variables

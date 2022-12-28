@@ -29,26 +29,30 @@ gui:
   ..
   elements:
     next-page: # Next page button item
-      slot: 53
+      slot: 53 # (**)
       item:
-        material: PAPER (*)
+        material: PAPER # (*)
         customModelData: 1
     previous-page: # Previous page button item
-      slot: 45
+      slot: 45 # (**)
       item:
-        material: PAPER (*)
+        material: PAPER # (*)
         customModelData: 2 (*)
     close: # Close button item
-      slot: 49
+      slot: 49 # (**)
       item:
-        material: BARRIER (*)
+        material: BARRIER # (*)
     reset: # Reset effects button item
-      slot: 50
+      slot: 50 # (**)
       item:
-        material: RED_STAINED_GLASS_PANE (*)
+        material: RED_STAINED_GLASS_PANE # (*)
     borders: # Borders item
-      material: BLACK_STAINED_GLASS_PANE (*)
+      material: BLACK_STAINED_GLASS_PANE # (*)
     default-icon: # Default effect icon item
-      material: LEATHER_BOOTS (*)
+      material: LEATHER_BOOTS # (*)
 ```
 (*) *see [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)*
+
+(**) *GUI slots*
+
+![](http://i.imgur.com/hkzyTZO.png)

@@ -3,8 +3,7 @@ For better optimization, we added an option that calculates and caches all mathe
 
 The best use case for "caching" is when all mathematical equations always yield the same value. For example, if your mathematical equation does not have dynamic variables such as random variables or a player's position, you can enable this feature.
 
-## Examples
-
+## Example
 ```yml
 effects:
   rainbow-circle:

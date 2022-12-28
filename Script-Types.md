@@ -124,7 +124,7 @@ scripts:
 
 ***
 
-### Presets
+# Presets
 > **preset (key)**
 
 * `key`: preset key (defined in presets.yml) 
@@ -132,7 +132,7 @@ scripts:
 
 ***
 
-### Play Sound
+# Play Sound
 > **sound [...]**
 
 * `name`: sound name (example = `entity.arrow.hit_player`) 
@@ -143,21 +143,21 @@ scripts:
 
 ***
 
-### Chat Message
+# Chat Message
 > **chat (message)**
 
 * Example: `chat <green><b>DEBUG:</b> x={x} y={y}, z={z}`
 
 ***
 
-### Actionbar
+# Actionbar
 > **actionbar (message)**
 
 * Example: `actionbar <green><b>DEBUG:</b> x={x} y={y}, z={z}`
 
 ***
 
-### Title
+# Title
 > **title title=(title) &&& subtitle=(subtitle) &&& fadeIn=(fadeIn) &&& stay=(stay) && fadeOut=(fadeOut)**
 
 * Examples

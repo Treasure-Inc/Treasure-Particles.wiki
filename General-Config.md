@@ -2,7 +2,15 @@
 # Notifications & GUI Animations
 `config.yml`
 ```yml
-notifications: true # if enabled, you will get a notification message every time you join the server
-gui:
-  animation: true # If disabled, GUI won't be animated (no color animations)
+version: "1.3.0"
+# Translations locale
+locale: EN
+# Toggle notifications
+# Players can disable notifications for themselves even if 'notifications' is enabled
+# If you set 'notifications' to false, it will be disabled for all players
+notifications: true
+# Toggle auto-update configurations
+# Disable this setting if you don't want your configurations to update automatically
+# If you set 'auto-update-configurations' to true, outdated files will automatically back up and be replaced with newer versions of it
+auto-update-configurations: true
 ```

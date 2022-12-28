@@ -3,7 +3,7 @@
 
 ## Effects
 
-* [Configuration scheme](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Configuration-Scheme)
+* [Basic Usage](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Basic-Usage)
 * [Creating new effect](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Creating-New-Effect)
 
 ### Presets

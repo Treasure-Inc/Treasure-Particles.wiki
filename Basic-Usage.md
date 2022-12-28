@@ -62,7 +62,7 @@ displayName: %helix-rainbow # Result: <rainbow>Rainbow Helix (locale: en)
 `permission` represents the permission needed for this effect.
 * Adding permission to effect can be done in 2 ways
 
-**1. Using hardcoded permission**
+**Using Hardcoded Permission**
 ```yml
 effects:
   rainbow-circle:
@@ -71,7 +71,7 @@ effects:
     permission: "trelytra.rainbow-circle"
 ```
 
-**2. Getting permission by key from config.yml**
+**Pulling Permission From config.yml**
 ```yml
 effects:
   rainbow-circle:

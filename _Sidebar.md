@@ -5,9 +5,9 @@
 
 * [Basics](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Basic-Usage)
 * [Creating Effect](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Creating-Effect)
-  * [Variables](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Caching)
+  * [Caching](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Caching)
   * [Variables](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Variables)
-  * [Variables](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Tick-Handlers)
+  * [Tick Handlers](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Tick-Handlers)
 
 ### Presets
 

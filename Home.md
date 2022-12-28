@@ -12,8 +12,7 @@ Welcome to the **Treasure Elytra** wiki page! To learn how to create the desired
 
 ### [Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets)
 
-## Colors
-  * [Adding new color scheme](https://github.com/ItsZypec/Treasure-Elytra/wiki/Adding-New-Color-Scheme)
+## [Color Schemes](https://github.com/ItsZypec/Treasure-Elytra/wiki/Adding-New-Color-Scheme)
 
 ## Configuration
 ### Main Config

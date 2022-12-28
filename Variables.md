@@ -10,8 +10,9 @@ effects:
     displayName: "%rainbow-circle"
     armorColor: "rainbow"
     permission: "%rainbow-effects"
-    variables: [ 'r', 'x', 'y' ] (*)
+    variables: [ 'r', 'x', 'y' ] # (*)
 ```
+*As seen in the example, we listed and defined the "r", "x", and "y" variables.*
 
 ## Pre-defined Variables
 Some variables are predefined by the plugin. A variable with the same name as these predefined variables should not be used.

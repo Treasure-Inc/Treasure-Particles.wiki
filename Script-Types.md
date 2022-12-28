@@ -95,7 +95,7 @@
 __Examples:__
 * `conditional (timer>=20) ? variable timer=0 : variable timer+=1`
   * Set *timer* to 0 when *timer* is greater than or equal to 20
-  * Add 1 to `timer` when *timer* is less than 20
+  * Add 1 to *timer* when *timer* is less than 20
 * `conditional (reverse==1 && x>90) ? variable reverse=0 : none`
   * Set *reverse* to 0 when *reverse* is equal to 1 and *x* is greater than 90
   * Otherwise, do nothing
@@ -106,7 +106,7 @@ __Examples:__
 __Note:__
 * You must put the conditions between `()`
 * You cannot put a condition inside a condition but you can define a preset for that.
-  * Create a preset in `presets.yml` (see [Presets](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Presets))
+  * Create a preset in *presets.yml* (see [Presets](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Presets))
   * In your condition, put the preset into the correct place
   * Example
 
@@ -123,3 +123,57 @@ scripts:
 ```
 
 ***
+
+### Presets
+> **preset (key)**
+
+* `key`: preset key (defined in presets.yml) 
+* Example: `preset play-sound`
+
+***
+
+### Play Sound
+> **sound [...]**
+
+* `name`: sound name (example = `entity.arrow.hit_player`) 
+* `clientSide`: plays sound only for the player if true (default = true)
+* `volume`: sound volume (default = 1)
+* `pitch`: sound pitch (default = 1)
+* Example: `sound [name=entity.arrow.hit_player,clientSide=true,volume=0.1,pitch=2]`
+
+***
+
+### Chat Message
+> **chat (message)**
+
+* Example: `chat <green><b>DEBUG:</b> x={x} y={y}, z={z}`
+
+***
+
+### Actionbar
+> **actionbar (message)**
+
+* Example: `actionbar <green><b>DEBUG:</b> x={x} y={y}, z={z}`
+
+***
+
+### Title
+> **title title=(title) &&& subtitle=(subtitle) &&& fadeIn=(fadeIn) &&& stay=(stay) && fadeOut=(fadeOut)**
+
+* Examples
+  * `title title=Active Effect &&& subtitle=<rainbow><b>Rainbow Circle &&& stay=20`
+  * `title subtitle=<b>PARKOUR! &&& fadeIn=10 &&& stay=60 &&& fadeOut=10`
+
+***
+
+### None
+> **none**
+
+* Does nothing
+
+***
+
+### Return
+> **return**
+
+* When `return` is executed, further lines won't be executed

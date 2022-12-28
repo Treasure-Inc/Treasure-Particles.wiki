@@ -20,30 +20,6 @@ effects:
           - particle [effect=redstone,direction=true,x={x},y={y},amount=10,origin=head*-1.25,colorScheme={name=rainbow;speed=0.75;revertWhenDone=false}]
 ```
 
-On the previous page, we've created a new effect. Now you will learn how to spawn particles, play sounds, send action bar messages or add/edit variables.
-
-# Permission
-
-Adding permission to effect can be done in 2 ways
-
-1. Using hardcoded permission
-```yml
-effects:
-  rainbow-circle:
-    displayName: "Rainbow Circle"
-    armorColor: "rainbow"
-    permission: "trelytra.rainbow-circle"
-```
-
-2. Getting permission by key from config.yml
-```yml
-effects:
-  rainbow-circle:
-    displayName: "Rainbow Circle"
-    armorColor: "rainbow"
-    permission: "%rainbow" # It will be replaced with the permission "rainbow" that is defined in the permissions section in `config.yml`
-```
-
 # Caching
 
 For better optimization, we added an option that calculates and caches all mathematical equations when the plugin is loaded. 

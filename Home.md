@@ -1,7 +1,7 @@
 ![TreasureElytra Wiki](https://i.hizliresim.com/nu1003c.png)
 Welcome to the **Treasure Elytra** wiki page! To learn how to create the desired effects using *TreasureElytra*, it is recommended to read the following pages in order. In addition, you can also examine the pre-added effects to get an idea.
 
-## Effects
+# Effects
 ### [Basic Usage](https://github.com/ItsZypec/Treasure-Elytra/wiki/Basic-Usage)
 * [Permissions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Basic-Usage#permission)
 ### [Creating Effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-Effect)
@@ -12,12 +12,11 @@ Welcome to the **Treasure Elytra** wiki page! To learn how to create the desired
 
 ### [Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets)
 
-## [Color Schemes](https://github.com/ItsZypec/Treasure-Elytra/wiki/Adding-New-Color-Scheme)
+# [Color Schemes](https://github.com/ItsZypec/Treasure-Elytra/wiki/Adding-New-Color-Scheme)
 
-## Configuration
-### Main Config
+# Configuration
+## Main Config
   * [General](https://github.com/ItsZypec/Treasure-Elytra/wiki/General-Config)
   * [Locale](https://github.com/ItsZypec/Treasure-Elytra/wiki/Locale)
   * [Permissions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Permissions)
-### Messages
-  * [Messages](https://github.com/ItsZypec/Treasure-Elytra/wiki/Messages)
+## [Translations](https://github.com/ItsZypec/Treasure-Elytra/wiki/Messages)

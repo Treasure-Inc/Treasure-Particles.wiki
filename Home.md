@@ -7,7 +7,8 @@ Welcome to the **Treasure Elytra** wiki page! To learn how to create the desired
 ### [Creating Effect](https://github.com/ItsZypec/Treasure-Elytra/wiki/Creating-Effect)
 * [Caching](https://github.com/ItsZypec/Treasure-Elytra/wiki/Caching)
 * [Variables](https://github.com/ItsZypec/Treasure-Elytra/wiki/Variables)
-* [Script Types](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types)
+* [Tick Handlers](https://github.com/ItsZypec/Treasure-Elytra/wiki/Tick-Handlers)
+  * [Script Types](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types)
 
 ### [Presets](https://github.com/ItsZypec/Treasure-Elytra/wiki/Presets)
 

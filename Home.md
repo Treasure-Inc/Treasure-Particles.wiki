@@ -15,7 +15,8 @@ Welcome to the **Treasure Elytra** wiki page! To learn how to create the desired
 # [Color Schemes](https://github.com/ItsZypec/Treasure-Elytra/wiki/Adding-New-Color-Scheme)
 
 # Configuration
-  * [General](https://github.com/ItsZypec/Treasure-Elytra/wiki/General-Config)
+  * [General Options](https://github.com/ItsZypec/Treasure-Elytra/wiki/General-Config)
+  * [GUI Animations/Elements](https://github.com/ItsZypec/Treasure-Elytra/wiki/GUI-Config)
   * [Locale](https://github.com/ItsZypec/Treasure-Elytra/wiki/Locale)
   * [Permissions](https://github.com/ItsZypec/Treasure-Elytra/wiki/Permissions)
 # [Translations](https://github.com/ItsZypec/Treasure-Elytra/wiki/Messages)

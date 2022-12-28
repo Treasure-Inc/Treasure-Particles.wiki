@@ -5,6 +5,7 @@ You can change the locale, toggle notifications, or toggle automatic configurati
 # Options
 `config.yml`
 ```yml
+# Do not change!
 version: "1.3.0"
 # Translations locale
 locale: EN

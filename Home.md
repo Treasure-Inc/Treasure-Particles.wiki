@@ -16,7 +16,7 @@ Welcome to the **Treasure Elytra** wiki page! To learn how to create the desired
 
 # Configuration
   * [General Options](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/General-Config)
-  * [GUI Animations/Elements](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/GUI-Config)
+  * [GUI Animation/Sounds/Elements](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/GUI-Config)
   * [Locale](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Locale)
   * [Permissions](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Permissions) 
  

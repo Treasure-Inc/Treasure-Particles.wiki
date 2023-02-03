@@ -1,3 +1,5 @@
+# OUTDATED!
+
 # Contents
 
 1. [Variables](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Edit-Variable)

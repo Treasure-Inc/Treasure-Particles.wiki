@@ -1,5 +1,3 @@
-# OUTDATED!
-
 # Contents
 
 1. [Variables](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Script-Types#Edit-Variable)
@@ -39,19 +37,17 @@
 ## Spawn Particle 
 > **particle [args]**
 
-| Arg | Description | Format | Example | Required/Optional(default value) | Exclusive |
+| Arg | Description | Format | Example(s) | Required/Optional(default value) | Exclusive |
 |-----------|---------------------------------------------|------------------------------|--------------------------------|-------------------|-|
 | effect    | [particle](https://github.com/ByteZ1337/ParticleLib/blob/master/src/main/java/xyz/xenondevs/particle/ParticleEffect.java) name                               | `effect=<PARTICLE>`          | `effect=redstone`              | **Required**      |*|
 | origin    | where the particle spawns from              | `origin=<HEAD/FEET/WORLD>` (*)           | `origin=feet`                  | **Required**      |*|
-| x         | particle location | `x=<DECIMAL>` *or* `x=<VARIABLE>` | `x={x}` | Optional *(default: 0)* |*|
-| y         | particle location | `y=<DECIMAL>` *or* `y=<VARIABLE>` | `y=-1`  | Optional *(default: 0)* |*|
-| z         | particle location | `z=<DECIMAL>` *or* `z=<VARIABLE>` | `z=1`   | Optional *(default: 0)* |*|
+| pos       | particle location                           | `pos={x=...;y=...;z=...}`    | `pos={x={x};y={y};z={z}}`      | Optional          |*|
 | offset    | particle offset                             | `offset={x=...;y=...;z=...}` | `offset={x={x};y={y};z={z}}`   | Optional          |*|
 | direction | rotate the effect to the player's direction | `direction=<BOOLEAN>`        | `direction=true` | Optional *(default: false)*     |*|
 | color     | color scheme name or hex color code         | *see below*                  | *see below*                    | Optional          |*|
-| speed     | particle speed                              | `speed=<FLOAT>`              | `speed=2.5`      | Optional *(default: 1)*         |*|
-| size      | particle size                               | `size=<FLOAT>`               | `size=1.5`       | Optional *(default: 1)*         |*|
-| amount    | particle amount                             | `amount=<INTEGER>`           | `amount=10`      | Optional *(default: 0)*         |*|
+| speed     | particle speed                              | `speed=<RANGE>`              | `speed=2.5`, `speed={var}`     | Optional *(default: 1)*         |*|
+| size      | particle size                               | `size=<RANGE>`               | `size=1.5`, `size={val={var};min=0;max=2}` | Optional *(default: 1)*         |*|
+| amount    | particle amount                             | `amount=<INTEGER>`           | `amount=10`, `amount={var}`      | Optional *(default: 0)*         |*|
 | block     | block data | `block={material=<MATERIAL>;data=<BYTE>}` (**) | `block={material=red_wool}` | Optional |*block_crack*, *block_dust* *block_marker*, *falling_dust* |
 | item      | item data | `item={material=<MATERIAL>;data=<INTEGER>}` (**) | `block={material=paper;data=1}` (CustomModelData=1) | Optional | *item_crack* |
 | roll      | roll data | `roll=<FLOAT>` | `roll=0.1` | Optional | *sculk_charge* |

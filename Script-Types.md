@@ -12,7 +12,7 @@
 10. [Return](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Return)
 
 ## Edit Variable
-> **variable ...**
+> **variable ...** *or* **var ...**
 
 1. Write the name of the variable which you wanna update.
 2. Insert operator like `=`, `+=`, `-=`, `*=` etc.
@@ -29,8 +29,8 @@
 * Examples
   * `variable r=2*{PI}*{i}/32`
   * `variable x=cos({r})`
-  * `variable y=sin({r})`
-  * `variable z=sqrt({x}^2 + 5*{x} - 3) % abs({x})`
+  * `var y=sin({r})`
+  * `var z=sqrt({x}^2 + 5*{x} - 3) % abs({x})`
 
 ***
 

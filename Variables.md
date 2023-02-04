@@ -27,11 +27,16 @@ Some variables are predefined by the plugin. A variable with the same name as th
 | `lastBoostMillis`   | Last elytra boost time in milliseconds (Paper 1.17+ is required) | `LBM`    |
 
 ### Player-related variables
-| Variable      | Description                | Aliases  |
-|---------------|----------------------------|----------|
-| `playerYaw`   | Player's yaw (y-rot)       | *        |
-| `playerPitch` | Player's pitch (x-rot)     | *        | 
-| `playerX`     | Player's x location        | *        | 
-| `playerY`     | Player's y location        | *        |
-| `playerY`     | Player's z location        | *        |
+| Variable         | Description                | Aliases  |
+|------------------|----------------------------|----------|
+| `playerYaw`      | Player's yaw (y-rot)       | *        |
+| `playerPitch`    | Player's pitch (x-rot)     | *        | 
+| `playerX`        | Player's x location        | *        | 
+| `playerY`        | Player's y location        | *        |
+| `playerZ`        | Player's z location        | *        |
+| `velocityX`      | Player's x vector          | *        |
+| `velocityY`      | Player's y vector          | *        |
+| `velocityZ`      | Player's z vector          | *        |
+| `veloticyLength` | Player's vector length     | *        |
 
+*[veloticyLength](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/util/Vector.html#lengthSquared()): magnitude of the vector squared*

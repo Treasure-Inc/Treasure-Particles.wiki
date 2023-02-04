@@ -12,7 +12,8 @@
 10. [Return](https://github.com/ItsZypec/Treasure-Elytra/wiki/Script-Types#Return)
 
 ## Edit Variable
-> **variable ...** *or* **var ...**
+> **variable ...**
+> **var ...**
 
 1. Write the name of the variable which you wanna update.
 2. Insert operator like `=`, `+=`, `-=`, `*=` etc.

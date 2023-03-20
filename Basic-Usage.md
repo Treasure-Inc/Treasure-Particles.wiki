@@ -28,7 +28,8 @@ effects:
     displayName: "NAME" # optional
     armorColor: "COLOR" # optional
     permission: "PERMISSION" # optional
-    icon: "MATERIAL" # optional
+    icon: # optional
+      material: "MATERIAL" # see below
     description: # optional
       - ..
       - ..

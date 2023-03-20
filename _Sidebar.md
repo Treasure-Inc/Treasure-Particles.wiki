@@ -20,7 +20,7 @@
 
 ## Configuration
 
-* [General Options](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/General-Config)
+* [General Options](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/General-Options)
 * [GUI Animation/Sounds/Elements](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/GUI-Config)
 * [Permissions](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Permissions)
 * [Translations](https://github.com/Treasure-Inc/Treasure-Elytra/wiki/Translations)

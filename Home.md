@@ -1,1 +1,1 @@
-![**NEW WIKI PAGE**](https://treasurestore.gitbook.io/treasure-particles)
+[**NEW WIKI PAGE**](https://treasurestore.gitbook.io/treasure-particles)

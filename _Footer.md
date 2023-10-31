@@ -1,1 +1,0 @@
-[Click to go to the new Wiki](https://treasurestore.gitbook.io/treasure-particles)

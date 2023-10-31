@@ -1,3 +1,1 @@
-![](https://i.hizliresim.com/7ci72g9.png)
-
-Need help? Join us on [Discord](https://discord.com/invite/qQbePCtSjh)
+[Click to go to the new Wiki](https://treasurestore.gitbook.io/treasure-particles)
